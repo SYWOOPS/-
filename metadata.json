@@ -1,0 +1,5 @@
+{
+  "name": "Modern Minesweeper",
+  "description": "A sleek, modern Minesweeper game built with React, Tailwind CSS, and Framer Motion.",
+  "requestFramePermissions": []
+}
